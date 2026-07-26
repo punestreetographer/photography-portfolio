@@ -26,6 +26,12 @@ const defaultPhotos = [
     title: "Mountain Sunrise",
     url: "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=80",
     category: "Nature"
+  },
+  {
+    id: crypto.randomUUID ? crypto.randomUUID() : "default-5",
+    title: "Film Reel Study",
+    url: "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=80",
+    category: "Film"
   }
 ];
 
