@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard | Photography Portfolio</title>
+    <meta
+      name="description"
+      content="Manage your photography portfolio from a simple admin panel."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://upload-widget.cloudinary.com/global/all.js" type="text/javascript"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo">ADMIN PANEL</a>
+      <a href="index.html" class="admin-link">← Back to site</a>
+    </nav>
+
+    <main class="admin-container">
+      <section class="admin-card">
+        <p class="eyebrow">Add a new photo</p>
+        <h2>Upload or add images instantly.</h2>
+        <p>
+          Add a photo by URL, or use Cloudinary if you configure your upload preset.
+        </p>
+
+        <form id="photoForm" class="admin-form">
+          <label>
+            Title
+            <input type="text" id="photoTitle" placeholder="Golden Hour Wedding" required />
+          </label>
+          <label>
+            Image URL
+            <input type="url" id="photoUrl" placeholder="https://images.unsplash.com/..." required />
+          </label>
+          <label>
+            Category
+            <select id="photoCategory">
+              <option>Weddings</option>
+              <option>Travel</option>
+              <option>Portraits</option>
+              <option>Nature</option>
+              <option>Street</option>
+              <option>Editorial</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary">Add to Gallery</button>
+        </form>
+      </section>
+
+      <section class="admin-card">
+        <p class="eyebrow">Cloud upload</p>
+        <button id="upload_widget" class="upload-btn">Upload with Cloudinary</button>
+        <p class="small-note">
+          If you leave the default Cloudinary placeholder values, this button will guide you to configure it.
+        </p>
+      </section>
+
+      <section class="admin-card">
+        <p class="eyebrow">Manage your gallery</p>
+        <div id="adminPhotoList" class="admin-photo-list"></div>
+      </section>
+
+      <section class="instructions">
+        <h3>Quick setup for real uploads</h3>
+        <ol>
+          <li>Create a free account at <a href="https://cloudinary.com" target="_blank" rel="noreferrer">Cloudinary</a>.</li>
+          <li>Create an unsigned upload preset from Settings → Upload.</li>
+          <li>Update the Cloudinary values in <strong>script.js</strong>.</li>
+        </ol>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Ray | Photography Portfolio</title>
+    <meta
+      name="description"
+      content="A cinematic photography portfolio with gallery categories, animated visuals, and a built-in admin area for managing photos."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo">ALEX RAY • PHOTOGRAPHY</a>
+      <div class="nav-links">
+        <a href="#gallery">Gallery</a>
+        <a href="#categories">Categories</a>
+        <a href="#contact">Contact</a>
+        <a href="admin.html" class="admin-link">Admin</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Cinematic • Editorial • Travel</p>
+        <h1>Stories told through light, emotion, and motion.</h1>
+        <p>
+          Elegant visuals for weddings, destination travel, intimate portraits,
+          and unforgettable stories.
+        </p>
+        <div class="hero-actions">
+          <a href="#gallery" class="btn btn-primary">Explore Gallery</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-badges">
+        <div><strong>300+</strong><span>Sessions</span></div>
+        <div><strong>12+</strong><span>Years</span></div>
+        <div><strong>24/7</strong><span>Availability</span></div>
+      </div>
+    </header>
+
+    <section class="highlights">
+      <div class="highlight-card">
+        <i class="fa-solid fa-camera-retro"></i>
+        <h3>Fine Art Photography</h3>
+        <p>Thoughtful composition and cinematic tones for personal and commercial projects.</p>
+      </div>
+      <div class="highlight-card">
+        <i class="fa-solid fa-location-dot"></i>
+        <h3>Destination Shoots</h3>
+        <p>Travel-ready storytelling shaped by local color, atmosphere, and emotion.</p>
+      </div>
+      <div class="highlight-card">
+        <i class="fa-solid fa-heart"></i>
+        <h3>Emotion First</h3>
+        <p>Every frame is designed to feel real, timeless, and deeply personal.</p>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Browse by style</p>
+        <h2>Different categories, one beautiful experience.</h2>
+      </div>
+      <div id="categoryFilters" class="category-filters"></div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Featured work</p>
+        <h2>Curated gallery with animated previews.</h2>
+      </div>
+      <div id="imageGrid" class="image-grid"></div>
+      <div id="emptyState" class="empty-state">No photos in this category yet.</div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="contact-shell">
+        <div>
+          <p class="eyebrow">Let’s create something unforgettable</p>
+          <h2>Available for commissions, weddings, and destination shoots.</h2>
+          <p>Reach out for bookings, collaborations, or a quick inquiry.</p>
+        </div>
+        <div class="contact-actions">
+          <a
+            href="https://wa.me/919876543210?text=Hello%20I%20would%20love%20to%20discuss%20a%20photo%20session."
+            target="_blank"
+            rel="noreferrer"
+            class="whatsapp-btn"
+          >
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+          <a href="mailto:hello@alexray.com" class="btn btn-secondary">Email Me</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button id="closeLightbox" class="lightbox-close" aria-label="Close preview">×</button>
+      <img id="lightboxImage" src="" alt="" />
+      <div id="lightboxMeta" class="lightbox-meta"></div>
+    </div>
+
+    <footer>
+      <p>© 2026 Alex Ray Photography. Built for GitHub Pages.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
